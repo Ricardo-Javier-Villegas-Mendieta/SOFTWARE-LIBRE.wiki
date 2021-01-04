@@ -1,5 +1,3 @@
-### Proyecto sobre sectores comerciales en España
-
 ## Autores
 
 Jonathan Alexis Adriano Peña y Ricardo Javier Villegas
