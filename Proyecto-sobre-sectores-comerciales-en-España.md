@@ -1,4 +1,4 @@
-## Autores
+## Colaboradores
 
 Jonathan Alexis Adriano Peña y Ricardo Javier Villegas
 
