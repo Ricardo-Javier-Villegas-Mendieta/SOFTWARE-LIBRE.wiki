@@ -15,7 +15,7 @@ Este módulo se accede sin necesidad de autenticación. Muestra información bá
 ## Módulo Seguridad
 Este módulo permite la administración de usuarios. Además, se guarda el registro de las actividades de los usuarios realizadas en la base de datos mediante auditoria. 
 <div align="center">
-<img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/seguridad.png"
+<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/seguridad.png"
      alt="seguridad"
      width="800" height="400" />
 </div>
@@ -23,7 +23,7 @@ Este módulo permite la administración de usuarios. Además, se guarda el regis
 El administrador puede acceder a la auditoria de los usuarios:
 
 <div align="center">
-<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/seguridad.png"
+<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/auditoria.png"
      alt="seguridad"
      width="800" height="400" />
 </div>
