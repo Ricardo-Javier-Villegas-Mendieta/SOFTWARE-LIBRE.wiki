@@ -16,7 +16,7 @@ La Web es accesible desde cualquier navegador por Internet y tiene información 
 
 # Indice General
 
-[1. Motivación Empresarial](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Motivaci%C3%B3n-Empresarial)
+[1. Motivación Empresarial](https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/wiki/Motivacion-empresarial)
 
 [2. ¿Como funciona la Web?](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/%C2%BFC%C3%B3mo-funciona-la-WEB%3F%F0%9F%8C%90)
 
