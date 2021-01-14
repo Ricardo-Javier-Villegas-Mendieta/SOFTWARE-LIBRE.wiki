@@ -23,7 +23,7 @@ Este módulo permite la administración de usuarios. Además, se guarda el regis
 El administrador puede acceder a la auditoria de los usuarios:
 
 <div align="center">
-<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/auditoria.png"
+<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/reporte1.png"
      alt="seguridad"
      width="800" height="400" />
 </div>
