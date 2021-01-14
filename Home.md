@@ -20,6 +20,6 @@ La Web es accesible desde cualquier navegador por Internet y tiene información 
 
 [2. ¿Como funciona la Web?](https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/wiki/web)
 
-[3. Colaboradores](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Colaboradores-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93)
+[3. Colaboradores](https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/wiki/Colaboradores-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93)
 
 [4. Licencia](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Licencia-%F0%9F%93%91)
