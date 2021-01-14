@@ -23,7 +23,7 @@ Este módulo permite la administración de usuarios. Además, se guarda el regis
 El administrador puede acceder a la auditoria de los usuarios:
 
 <div align="center">
-<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/reporte1.png"
+<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/seguridad.png"
      alt="seguridad"
      width="800" height="400" />
 </div>
@@ -41,7 +41,7 @@ Este módulo consiste en la creación y publicación de reportes avanzados, cuya
 El usuario registrado puede visualizar reportes especializados:
 
 <div align="center">
-<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/seguridad.png"
+<img src="https://github.com/Ricardo-Javier-Villegas-Mendieta/SOFTWARE-LIBRE/blob/main/Imagenes_Wiki/reporte_1.png"
      alt="seguridad"
      width="800" height="400" />
 </div>
